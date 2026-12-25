@@ -1,0 +1,16 @@
+# CODEOWNERS
+#
+# Who must review a change to a path.
+#
+# These are GitHub usernames, not names. A CODEOWNERS entry pointing at an
+# account that does not exist is silently ignored by GitHub, which is worse
+# than having no entry at all.
+#
+# This repository is a repository of its own: the paths of one are not the
+# paths of another, and a fork published on its own holds none of the
+# organisation's layout. So this file names the owner of the repository it
+# is installed in, and every path in it.
+#
+# Format: path  @owner
+
+*               @piperuntime

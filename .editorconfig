@@ -1,0 +1,52 @@
+# --- .editorconfig ----------------------------------------------------------
+# The standard for every repository.
+#
+# Editors that do not read this file will ignore it; that is fine. It exists
+# so that the ones that do agree on the basics: no trailing whitespace, one
+# final newline, LF endings, and the indentation each language actually uses.
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+# --- markdown ---------------------------------------------------------------
+# Two trailing spaces are a line break in Markdown, so they are kept.
+[*.md]
+trim_trailing_whitespace = false
+
+# --- rust -------------------------------------------------------------------
+[*.rs]
+indent_size = 4
+max_line_length = 120
+
+# --- python -----------------------------------------------------------------
+[*.py]
+indent_size = 4
+max_line_length = 120
+
+[*.{yml,yaml}]
+indent_size = 2
+
+[*.{json,jsonc,toml}]
+indent_size = 2
+
+[*.{ts,tsx,js,jsx}]
+indent_size = 2
+
+[*.go]
+indent_style = tab
+
+[*.php]
+indent_size = 4
+
+[Makefile]
+indent_style = tab
+
+[*.{sh,bash}]
+indent_size = 2

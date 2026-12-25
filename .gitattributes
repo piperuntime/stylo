@@ -1,0 +1,81 @@
+# --- .gitattributes --------------------------------------------------------
+# The standard for every repository.
+#
+# Normalise line endings on checkin, so a file committed from Windows and the
+# same file committed from macOS do not differ by a byte on every line.
+
+* text=auto eol=lf
+
+# --- text that must keep its own line endings -----------------------------
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# --- binary ----------------------------------------------------------------
+# Marked as binary so Git never tries to diff them or normalise their
+# line endings.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.ico  binary
+*.pdf  binary
+*.zip  binary
+*.gz   binary
+*.bz2  binary
+*.xz   binary
+*.zst  binary
+*.7z   binary
+*.rar  binary
+*.tar  binary
+*.so   binary
+*.dylib binary
+*.dll  binary
+*.exe  binary
+*.bin  binary
+*.der  binary
+*.class binary
+*.wasm binary
+*.whl  binary
+*.pyc  binary
+*.pyd  binary
+*.o    binary
+*.a    binary
+*.rlib binary
+
+# --- vendored and generated -------------------------------------------------
+# A vendored upstream tree keeps its own history and its own licence. It is
+# not project code and must not be counted as such.
+**/vendors/**                      linguist-vendored
+
+# Generated code: not written by hand, so a diff against it means nothing.
+**/*.pb.go linguist-generated
+**/pb_schema.rs linguist-generated
+**/*_pb2.py linguist-generated
+**/*_pb2.pyi linguist-generated
+
+# --- lockfiles --------------------------------------------------------------
+# Lockfiles are committed; they are never generated into the working tree
+# only, so they need no special treatment.
+Cargo.lock    text eol=lf
+uv.lock       text eol=lf
+package-lock.json text eol=lf
+composer.lock text eol=lf
+go.sum        text eol=lf
+
+# --- language defaults ------------------------------------------------------
+*.rs   text
+*.py   text
+*.ts   text
+*.tsx  text
+*.js   text
+*.jsx  text
+*.go   text
+*.php  text
+*.md   text
+*.toml text
+*.yml  text
+*.yaml text
+*.json text
+*.sh   text eol=lf
